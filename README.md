@@ -2,6 +2,8 @@
 
 Empowering Women Entrepreneurs in Vietnam through fintech, mentorship, and social commerce.
 
+*Repository: independentstudyentrepreneurship*
+
 ## Overview
 
 HerVenture Hub is a comprehensive platform designed to close Vietnam's $6.2 billion credit gap for women-led SMEs. The platform combines:
